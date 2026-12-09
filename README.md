@@ -16,4 +16,15 @@ All the align things I know :
 
 These commands can also be used to align pictures:
 
-<p align="left">
+<p align="left"><img width="300" alt="1000324946" src="https://github.com/user-attachments/assets/9a547711-0772-46a5-80bc-601467f77777" />
+
+<p align="center"><img width="300" alt="1000324946" src="https://github.com/user-attachments/assets/9a547711-0772-46a5-80bc-601467f77777" />
+
+<p align="right"><img width="300" alt="1000324946" src="https://github.com/user-attachments/assets/9a547711-0772-46a5-80bc-601467f77777" />
+
+See how all those images stick to different positions? It's possible because of <\p align="x">!
+
+There's also a command with a <\div prefix, which, if i am not wrong, works just like "<\p align="x">, but there's also an option to make it <\div id="header">. i have NO idea what this does.
+
+<div id="header" align="center">
+<div align="right"> 
